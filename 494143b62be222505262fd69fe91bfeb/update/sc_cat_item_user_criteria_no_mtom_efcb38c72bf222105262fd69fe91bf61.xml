@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_user_criteria_no_mtom">
+    <sc_cat_item_user_criteria_no_mtom action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="問い合わせ申請フォーム0003">27cb38c72bf222105262fd69fe91bf60</sc_cat_item>
+        <sys_class_name>sc_cat_item_user_criteria_no_mtom</sys_class_name>
+        <sys_created_by>haru.nakano</sys_created_by>
+        <sys_created_on>2025-07-22 01:45:44</sys_created_on>
+        <sys_id>efcb38c72bf222105262fd69fe91bf61</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>問い合わせ申請フォーム0003.SNC External</sys_name>
+        <sys_package display_value="app 0003" source="x_thl_app_0003">494143b62be222505262fd69fe91bfeb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0003">494143b62be222505262fd69fe91bfeb</sys_scope>
+        <sys_update_name>sc_cat_item_user_criteria_no_mtom_efcb38c72bf222105262fd69fe91bf61</sys_update_name>
+        <sys_updated_by>haru.nakano</sys_updated_by>
+        <sys_updated_on>2025-07-22 01:45:44</sys_updated_on>
+        <user_criteria display_value="SNC External">66c1b50e730333009508738234f6a7c9</user_criteria>
+    </sc_cat_item_user_criteria_no_mtom>
+</record_update>

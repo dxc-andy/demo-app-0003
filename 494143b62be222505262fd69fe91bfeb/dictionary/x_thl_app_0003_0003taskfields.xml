@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d85570c32bf222105262fd69fe91bf75" extends="x_thl_phd_core_tr_task_fields" label="問い合わせ申請0003TaskFields" max_length="40" name="x_thl_app_0003_0003taskfields" type="collection">
+        <element label="作業内容" max_length="4000" name="u_inquiry_resonse" type="string"/>
+        <element choice="1" label="ステータス" max_length="40" name="u_state" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="対応中" sequence="0" value="対応中"/>
+                <element inactive_on_update="false" label="完了" sequence="1" value="完了"/>
+            </choice>
+        </element>
+    </element>
+</database>

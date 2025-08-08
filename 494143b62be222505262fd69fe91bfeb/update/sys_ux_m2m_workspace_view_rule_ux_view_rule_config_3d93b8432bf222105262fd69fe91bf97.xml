@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_m2m_workspace_view_rule_ux_view_rule_config">
+    <sys_ux_m2m_workspace_view_rule_ux_view_rule_config action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_ux_m2m_workspace_view_rule_ux_view_rule_config</sys_class_name>
+        <sys_created_by>haru.nakano</sys_created_by>
+        <sys_created_on>2025-07-22 01:09:50</sys_created_on>
+        <sys_id>3d93b8432bf222105262fd69fe91bf97</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>demo.PHD Core Workspace View Config</sys_name>
+        <sys_package display_value="app 0003" source="x_thl_app_0003">494143b62be222505262fd69fe91bfeb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0003">494143b62be222505262fd69fe91bfeb</sys_scope>
+        <sys_update_name>sys_ux_m2m_workspace_view_rule_ux_view_rule_config_3d93b8432bf222105262fd69fe91bf97</sys_update_name>
+        <sys_updated_by>haru.nakano</sys_updated_by>
+        <sys_updated_on>2025-07-22 01:09:50</sys_updated_on>
+        <view_rules_configuration display_value="PHD Core Workspace View Config">ea8f73fc83a6a6108d809630ceaad3d3</view_rules_configuration>
+        <workspace_view_rule display_value="demo">4c1278032bf222105262fd69fe91bf7b</workspace_view_rule>
+    </sys_ux_m2m_workspace_view_rule_ux_view_rule_config>
+</record_update>
