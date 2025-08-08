@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>haru.nakano</sys_created_by>
+        <sys_created_on>2025-07-18 07:29:03</sys_created_on>
+        <sys_id>f904a17d2b326a505262fd69fe91bf1a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_thl_app_0003_tr_variables_inquiry_00000.x_thl_app_0003.admin</sys_name>
+        <sys_package display_value="app 0003" source="x_thl_app_0003">494143b62be222505262fd69fe91bfeb</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0003">494143b62be222505262fd69fe91bfeb</sys_scope>
+        <sys_security_acl display_value="x_thl_app_0003_tr_variables_inquiry_00000">7d04617d2b326a505262fd69fe91bfbf</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_f904a17d2b326a505262fd69fe91bf1a</sys_update_name>
+        <sys_updated_by>haru.nakano</sys_updated_by>
+        <sys_updated_on>2025-07-18 07:29:03</sys_updated_on>
+        <sys_user_role display_value="x_thl_app_0003.admin" name="x_thl_app_0003.admin">1d4143b62be222505262fd69fe91bff0</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0003">494143b62be222505262fd69fe91bfeb</application>
+        <file_path/>
+        <instance_id>7b7382a6eb0fca145a2dfceacad0cdd5</instance_id>
+        <instance_name>persoldev3</instance_name>
+        <name>sys_security_acl_role_f904a17d2b326a505262fd69fe91bf1a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>haru.nakano</sys_created_by><sys_created_on>2025-07-18 07:29:03</sys_created_on><sys_id>f904a17d2b326a505262fd69fe91bf1a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_thl_app_0003_tr_variables_inquiry_00000.x_thl_app_0003.admin</sys_name><sys_package display_value="app 0003" source="x_thl_app_0003">494143b62be222505262fd69fe91bfeb</sys_package><sys_policy/><sys_scope display_value="app 0003">494143b62be222505262fd69fe91bfeb</sys_scope><sys_security_acl display_value="x_thl_app_0003_tr_variables_inquiry_00000">7d04617d2b326a505262fd69fe91bfbf</sys_security_acl><sys_update_name>sys_security_acl_role_f904a17d2b326a505262fd69fe91bf1a</sys_update_name><sys_updated_by>haru.nakano</sys_updated_by><sys_updated_on>2025-07-18 07:29:03</sys_updated_on><sys_user_role display_value="x_thl_app_0003.admin" name="x_thl_app_0003.admin">1d4143b62be222505262fd69fe91bff0</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>1496918283</payload_hash>
+        <record_name>x_thl_app_0003_tr_variables_inquiry_00000.x_thl_app_0003.admin</record_name>
+        <reverted_from/>
+        <source>914143b62be222505262fd69fe91bfed</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>haru.nakano</sys_created_by>
+        <sys_created_on>2025-07-18 07:29:03</sys_created_on>
+        <sys_id>7104a17d2b326a505262fd69fe91bf1e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1981c6fc3ba0000001</sys_recorded_at>
+        <sys_updated_by>haru.nakano</sys_updated_by>
+        <sys_updated_on>2025-07-18 07:29:03</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>f504a17da8326a502ebefc75354aa41d</update_guid>
+        <update_guid_history>f504a17da8326a502ebefc75354aa41d:1496918283</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">7c84697d2b326a505262fd69fe91bfe5</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>haru.nakano</sys_created_by>
+        <sys_created_on>2025-07-18 07:31:10</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>056ed58db63849928088d4f9a27d2fe1</sys_id>
+        <sys_metadata>f904a17d2b326a505262fd69fe91bf1a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_thl_app_0003_tr_variables_inquiry_00000.x_thl_app_0003.admin</sys_name>
+        <sys_package display_value="app 0003" source="x_thl_app_0003">494143b62be222505262fd69fe91bfeb</sys_package>
+        <sys_parent display_value="">7d04617d2b326a505262fd69fe91bfbf</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="app 0003">494143b62be222505262fd69fe91bfeb</sys_scope>
+        <sys_scope_delete display_value="">64af2e674d4846949cb2510abe1c4ae4</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_f904a17d2b326a505262fd69fe91bf1a</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_f904a17d2b326a505262fd69fe91bf1a">7104a17d2b326a505262fd69fe91bf1e</sys_update_version>
+        <sys_updated_by>haru.nakano</sys_updated_by>
+        <sys_updated_on>2025-07-18 07:31:10</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
